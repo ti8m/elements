@@ -9,6 +9,29 @@ Beautiful API documentation powered by OpenAPI and Markdown. Use these UI compon
 
 Available as React Components, or Web Components, you can use Elements all together to build beautiful three-column "Stripe-esque" documentation, or stacked documentation thats easier for integrating into existing Content Management Systems with their own navigation.
 
+# ti&m Fork
+
+This repository is a fork of [stoplightio/elements](https://github.com/stoplightio/elements). It carries fixes that are important to us on top of the upstream code base and is regularly synced with upstream `main`.
+
+## Versioning
+
+The fork's package versions are derived from the upstream version they are based on, with a two-digit running number appended to the patch version:
+
+```
+<upstream major>.<upstream minor>.<upstream patch><two-digit running number>
+```
+
+This makes it easy to see which upstream version a release is based on. For example, upstream `9.0.21` becomes `9.0.2101`, `9.0.2102`, etc. in the fork.
+
+When syncing with upstream:
+
+- Keep the fork's versions when resolving merge conflicts.
+- Afterwards, update the base part to the new upstream version and restart the running number at `01` (e.g. `9.0.2104` → `9.0.3001` after syncing with upstream `9.0.30`).
+- Update the version in all of these places:
+  - `version` in `packages/elements-core/package.json`, `packages/elements/package.json` and `packages/elements-dev-portal/package.json`
+  - the `@stoplight/elements-core` dependency range in `packages/elements/package.json` and `packages/elements-dev-portal/package.json`
+  - `appVersion` in `packages/elements-dev-portal/src/version.ts`
+
 # Overview
 
 - [Overview](#overview)
