@@ -1,2 +1,2 @@
 // auto-updated during build
-export const appVersion = '3.0.2104';
+export const appVersion = '3.0.3001';
